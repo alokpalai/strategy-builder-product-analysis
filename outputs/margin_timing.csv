@@ -1,0 +1,7 @@
+segment,margin_timing,review_sessions,review_to_order_pct
+multileg_trader,margin known,18142,81.8
+multileg_trader,margin seen late,1610,37.6
+new_to_fo,margin known,287,36.2
+new_to_fo,margin seen late,185,17.8
+option_buyer,margin known,1638,55.3
+option_buyer,margin seen late,813,21.3
